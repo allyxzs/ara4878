@@ -1,0 +1,10 @@
+name: ara4878
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clothing Upcycling Guide — Interactive clothing upcycling guide with educational guidance, myths and truths and FAQs (ARA 4878, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4878:
+    main: src/main.cr
